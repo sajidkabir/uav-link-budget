@@ -1,0 +1,1 @@
+{"bandwidth_hz":1000000.0,"description":"2.4 GHz control link, EU 100 mW EIRP cap, whip antennas","freq_mhz":2400.0,"required_margin_db":10.0,"rx_gain_dbi":2.0,"sensitivity_dbm":-105.0,"tx_gain_dbi":2.0,"tx_power_dbm":20.0}
