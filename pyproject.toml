@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "uav-link-budget"
+version = "0.1.0"
+description = "UAV command and control link budgets in Python: Friis path loss, EIRP, link margin, maximum range, Fresnel zone, radio horizon, and Shannon capacity"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sajid Kabir Saji" }]
+requires-python = ">=3.10"
+keywords = ["uav", "drone", "link-budget", "friis", "rf", "fresnel", "c2-link", "bvlos", "aviation", "radio"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.urls]
+Homepage = "https://github.com/sajidkabir/uav-link-budget"
+Repository = "https://github.com/sajidkabir/uav-link-budget"
+Issues = "https://github.com/sajidkabir/uav-link-budget/issues"
+Changelog = "https://github.com/sajidkabir/uav-link-budget/blob/main/CHANGELOG.md"
+
+[project.scripts]
+uav-link-budget = "uav_link_budget.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uav_link_budget"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
