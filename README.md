@@ -1,4 +1,5 @@
 # uav-link-budget
+> Try it in your browser: [sajidkabir.com/uav-link-budget](https://sajidkabir.com/uav-link-budget) · Install: `pip install uav-link-budget`
 
 [![CI](https://github.com/sajidkabir/uav-link-budget/actions/workflows/ci.yml/badge.svg)](https://github.com/sajidkabir/uav-link-budget/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
